@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Свежие новости">
+<title>Голос Сожружества</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<button id="tg" type="button" aria-label="Сменить тему"></button>
+<header class="hero">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div>
+    <h1 id="brand">Голос Содружества</h1>
+    <p class="sub">Главное за день. Коротко и по делу.</p>
+  </div>
+  <div class="hint"></div>
+</header>
+<div class="ticker" aria-hidden="true"><div id="track"></div></div>
+<main id="grid"></main>
+<footer>© <span id="yr"></span> Голос Содружества</footer>
+</body>
+</html>

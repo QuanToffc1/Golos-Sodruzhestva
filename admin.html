@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<title>Админ-панель</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+<script src="admin.js" defer></script>
+</head>
+<body>
+<button id="tg" type="button" aria-label="Сменить тему"></button>
+<div class="wrap">
+  <h1>Админ-панель</h1>
+
+  <section id="login">
+    <p class="hint2">Доступ даёт только ваш токен GitHub. Он хранится в этой вкладке и исчезает при её закрытии.</p>
+    <label for="o">Ваш логин GitHub</label><input id="o" autocomplete="off">
+    <label for="n">Название репозитория</label><input id="n" autocomplete="off">
+    <label for="b">Ветка</label><input id="b" value="main" autocomplete="off">
+    <label for="tk">Токен (fine-grained)</label><input id="tk" type="password" autocomplete="off">
+    <button class="btn" id="go" type="button">Войти</button>
+  </section>
+
+  <section id="ed" hidden>
+    <label for="ti">Заголовок</label><input id="ti" maxlength="140">
+    <label for="tg2">Рубрика</label><input id="tg2" maxlength="30" placeholder="Например: Город">
+    <label for="tx">Текст</label><textarea id="tx" maxlength="3000"></textarea>
+    <label for="lk">Ссылка на источник (необязательно)</label><input id="lk" placeholder="https://...">
+    <button class="btn" id="pub" type="button">Опубликовать</button>
+    <button class="btn ghost" id="out" type="button">Выйти</button>
+    <h2 style="margin-top:2.5rem">Опубликовано</h2>
+    <div id="list"></div>
+  </section>
+
+  <p id="msg" role="status"></p>
+</div>
+</body>
+</html>
